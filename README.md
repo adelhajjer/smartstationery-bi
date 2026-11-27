@@ -1,0 +1,79 @@
+# SmartStationery – Dataset
+
+Data used in the graduation project **SmartStationery: Business Intelligence and Predictive Analytics for Sales Performance and Demand Forecasting** (University of Petra, Department of Business Intelligence and Data Analytics, 2026/2027).
+
+The dataset represents a Jordanian stationery and toys retailer, *Middle East Stationery & Toys*. It was prepared specifically for this project from a written specification (product catalogue, Jordanian dinar price levels, supplier relationships and seasonal demand rules). It contains no records of any real company or person. Currency: **JOD**.
+
+## Files
+
+| File | Rows | Description |
+|---|---|---|
+| `Middle_East_Stationery_Dataset.xlsx` | 3 sheets | Master workbook: `Orders`, `Products`, `Suppliers` |
+| `Orders.csv` | 98,000 | One row per sold product line, 1 Jan 2023 – 27 Oct 2026 |
+| `Products.csv` | 4,899 | Product catalogue (35 categories, 198 brands) |
+| `Suppliers.csv` | 22 | Supplier master data |
+
+The CSV files are exports of the three workbook sheets (UTF-8, comma-separated, header row). Dates are written as `YYYY-MM-DD HH:MM:SS` (Orders) and `YYYY-MM-DD` (Products). Read `Phone_Number` as text to keep the leading zero.
+
+## Relationships
+
+```
+Suppliers (Supplier_ID) 1 ──< Products (Supplier_ID, Product_ID) 1 ──< Orders (Product_ID)
+```
+
+All `Orders.Product_ID` values exist in `Products`; all `Products.Supplier_ID` values exist in `Suppliers`.
+
+## Columns
+
+### Orders.csv
+| Column | Type | Description |
+|---|---|---|
+| Order_ID | text | `ORD-YYYY-NNNNN`, unique, numbered in date order |
+| Order_Date | datetime | Date and time of sale |
+| Product_ID | text | FK → Products |
+| Quantity | integer | Units sold on the line (1–60) |
+| Unit_Price | decimal (JOD) | Price charged per unit |
+| Total_Amount | decimal (JOD) | `Quantity × Unit_Price × (1 − Discount_Percentage/100)`, rounded to 2 dp |
+| Payment_Method | text | Cash, Visa, Mastercard, CliQ, Cash on Delivery |
+| Discount_Percentage | integer | 0, 5, 10, 15, 20, 25, 30 |
+
+### Products.csv
+| Column | Type | Description |
+|---|---|---|
+| Product_ID | text | `PRD-0001` … `PRD-4899`, unique |
+| Product_Name | text | Brand + item type + variant |
+| Category | text | 35 categories (20 stationery, 15 toys) |
+| Brand | text | 198 brands |
+| Purchase_Price | decimal (JOD) | Catalogue purchase cost |
+| Selling_Price | decimal (JOD) | Catalogue list price |
+| Stock_Quantity | integer | Units on hand (single snapshot) |
+| Supplier_ID | text | FK → Suppliers |
+| Product_Rating | decimal | 1.0–5.0 |
+| Warranty_Months | integer | 0, 3, 6, 12, 24 |
+| Launch_Date | date | Date the item was listed |
+
+### Suppliers.csv
+| Column | Type | Description |
+|---|---|---|
+| Supplier_ID | text | `SUP-01` … `SUP-22`, unique |
+| Supplier_Name | text | Supplier name |
+| City | text | Jordanian city |
+| Phone_Number | text | Landline, leading zero |
+| Categories_Supplied | text | Broad category label (10 labels) |
+| Payment_Terms | text | Net 30 / Net 45 / Net 60 / Cash on Delivery |
+| Lead_Time_Days | integer | Typical restock lead time (3–30) |
+| Supplier_Rating | decimal | 1–5 |
+
+## Loading
+
+```python
+import pandas as pd
+orders    = pd.read_csv("Orders.csv", parse_dates=["Order_Date"])
+products  = pd.read_csv("Products.csv", parse_dates=["Launch_Date"])
+suppliers = pd.read_csv("Suppliers.csv", dtype={"Phone_Number": str})
+df = orders.merge(products, on="Product_ID").merge(suppliers, on="Supplier_ID", suffixes=("", "_supplier"))
+```
+
+## Licence / use
+
+Prepared for academic use in the SmartStationery graduation project.

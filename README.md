@@ -2,7 +2,7 @@
 
 Data used in the graduation project **SmartStationery: Business Intelligence and Predictive Analytics for Sales Performance and Demand Forecasting** (University of Petra, Department of Business Intelligence and Data Analytics, 2026/2027).
 
-The dataset represents a Jordanian stationery and toys retailer, *Middle East Stationery & Toys*. It was prepared specifically for this project from a written specification (product catalogue, Jordanian dinar price levels, supplier relationships and seasonal demand rules). It contains no records of any real company or person. Currency: **JOD**.
+The dataset represents a Jordanian stationery and toys retailer, *Middle East Stationery & Toys*. Currency: **JOD**.
 
 ## Files
 

@@ -64,6 +64,21 @@ All `Orders.Product_ID` values exist in `Products`; all `Products.Supplier_ID` v
 | Lead_Time_Days | integer | Typical restock lead time (3–30) |
 | Supplier_Rating | decimal | 1–5 |
 
+## Notebooks (run on Google Colab, read data directly from this repository)
+
+| Notebook | Purpose | Open in Colab |
+|---|---|---|
+| `01_data_cleaning_and_transformation.ipynb` | Quality checks, type standardisation, derived fields, star schema, aggregates, export | https://colab.research.google.com/github/adelhajjer/smartstationery-bi/blob/main/01_data_cleaning_and_transformation.ipynb |
+| `02_exploratory_data_analysis.ipynb` | Distributions, trend, seasonality, weekday/hour, categories, Pareto, discounts, payments, suppliers, inventory | https://colab.research.google.com/github/adelhajjer/smartstationery-bi/blob/main/02_exploratory_data_analysis.ipynb |
+| `03_forecasting_models.ipynb` | Seasonal naive, Holt-Winters, SARIMA(X), XGBoost — rolling-origin backtest and final forecasts | https://colab.research.google.com/github/adelhajjer/smartstationery-bi/blob/main/03_forecasting_models.ipynb |
+
+## Outputs
+
+- `outputs/cleaning/` — star schema (`fact_sales`, `dim_product`, `dim_supplier`, `dim_date`) and aggregates (daily, weekly, monthly, category-month, category-week, product-month), plus the quality-check log. Load these into Power BI.
+- `outputs/eda/` — summary tables from the exploratory analysis.
+- `outputs/forecasting/` — model metrics (`forecast_metrics.csv`), rolling-origin forecasts, selected models and the final forecast `forecast_oct2026_jan2027.csv`.
+- `figures/eda/`, `figures/forecasting/` — all figures used in the report.
+
 ## Loading
 
 ```python

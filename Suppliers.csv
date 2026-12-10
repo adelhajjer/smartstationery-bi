@@ -1,0 +1,23 @@
+Supplier_ID,Supplier_Name,City,Phone_Number,Categories_Supplied,Payment_Terms,Lead_Time_Days,Supplier_Rating
+SUP-01,Middle East Stationery Wholesale Co.,Amman,068106340,Stationery,Net 60,10,4.7
+SUP-02,Al-Quds Paper & Office Trading,Amman,061021979,Office Supplies,Net 60,5,4.6
+SUP-03,Petra School Supplies Distribution,Amman,064312128,School Supplies,Net 60,10,3.2
+SUP-04,Levant Writing Instruments LLC,Amman,064114534,Writing Instruments,Net 30,30,4.6
+SUP-05,Zarqa Educational Materials Co.,Zarqa,062349755,Educational Products,Net 30,30,4.4
+SUP-06,Irbid Art & Craft Supplies,Irbid,063174254,Art and Craft,Net 30,5,4.1
+SUP-07,Aqaba Free Zone Toy Imports,Aqaba,060334748,Toys,Net 45,21,3.9
+SUP-08,Jordan Toys & Games Distribution,Amman,060857374,Toys and Games,Cash on Delivery,10,3.3
+SUP-09,Nour Al-Sharq Trading Est.,Amman,067773356,Toys,Cash on Delivery,21,4.7
+SUP-10,Gulf-Jordan STEM Education Co.,Amman,066192002,Educational Products,Net 60,3,3.4
+SUP-11,Al-Hikma Office Solutions,Amman,068694564,Office Supplies,Cash on Delivery,30,3.5
+SUP-12,Salt Adhesives & Cutting Tools Co.,Salt,069560605,Stationery,Net 30,21,4.6
+SUP-13,Amman Kids World Imports,Amman,067614173,Toys,Cash on Delivery,18,4.3
+SUP-14,Wadi Rum Creative Supplies,Aqaba,063635681,Art and Craft,Net 30,10,4.1
+SUP-15,Jabal Amman Paper Products,Amman,069596987,Paper Products,Net 30,7,3.4
+SUP-16,Irbid Smart Toys Co.,Irbid,066243519,Electronic Toys,Net 60,14,3.6
+SUP-17,Madaba Stationery Traders,Madaba,067798936,Stationery,Net 45,18,3.4
+SUP-18,Royal Jordanian Games Co.,Amman,063220163,Toys and Games,Net 30,3,3.7
+SUP-19,Zarqa Bags & Leather Industries,Zarqa,062266112,School Supplies,Net 30,10,4.5
+SUP-20,Karak Model & Hobby Supplies,Karak,065124723,Toys,Cash on Delivery,18,3.4
+SUP-21,Jerash Craft & Music Trading,Jerash,063213456,Toys,Net 30,30,4.7
+SUP-22,Amman International Office Depot,Amman,061924717,Office Supplies,Cash on Delivery,21,4.3

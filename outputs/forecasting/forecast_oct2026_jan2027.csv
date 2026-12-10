@@ -1,0 +1,153 @@
+level,series,period,forecast_net_sales,model
+Category,Action Figures,2026-10,1016.79,Seasonal naive
+Category,Action Figures,2026-11,1423.94,Seasonal naive
+Category,Action Figures,2026-12,1600.13,Seasonal naive
+Category,Action Figures,2027-01,1255.59,Seasonal naive
+Category,Art and Drawing Supplies,2026-10,2082.61,Seasonal naive
+Category,Art and Drawing Supplies,2026-11,1993.61,Seasonal naive
+Category,Art and Drawing Supplies,2026-12,2305.36,Seasonal naive
+Category,Art and Drawing Supplies,2027-01,4347.86,Seasonal naive
+Category,Baby Toys,2026-10,873.93,Seasonal naive
+Category,Baby Toys,2026-11,715.3,Seasonal naive
+Category,Baby Toys,2026-12,859.09,Seasonal naive
+Category,Baby Toys,2027-01,474.4,Seasonal naive
+Category,Board Games,2026-10,1554.59,Seasonal naive
+Category,Board Games,2026-11,2080.82,Seasonal naive
+Category,Board Games,2026-12,3056.04,Seasonal naive
+Category,Board Games,2027-01,1993.43,Seasonal naive
+Category,Building Blocks,2026-10,2492.83,Seasonal naive
+Category,Building Blocks,2026-11,5152.49,Seasonal naive
+Category,Building Blocks,2026-12,5931.31,Seasonal naive
+Category,Building Blocks,2027-01,3836.1,Seasonal naive
+Category,Calculators,2026-10,1781.85,Seasonal naive
+Category,Calculators,2026-11,5624.96,Seasonal naive
+Category,Calculators,2026-12,4245.8,Seasonal naive
+Category,Calculators,2027-01,5465.77,Seasonal naive
+Category,Creative and Craft Kits,2026-10,538.69,Seasonal naive
+Category,Creative and Craft Kits,2026-11,1000.42,Seasonal naive
+Category,Creative and Craft Kits,2026-12,929.8,Seasonal naive
+Category,Creative and Craft Kits,2027-01,703.87,Seasonal naive
+Category,Desk Accessories,2026-10,344.22,Seasonal naive
+Category,Desk Accessories,2026-11,320.24,Seasonal naive
+Category,Desk Accessories,2026-12,311.04,Seasonal naive
+Category,Desk Accessories,2027-01,907.78,Seasonal naive
+Category,Dolls,2026-10,1165.96,Seasonal naive
+Category,Dolls,2026-11,1146.56,Seasonal naive
+Category,Dolls,2026-12,1564.05,Seasonal naive
+Category,Dolls,2027-01,1212.03,Seasonal naive
+Category,Educational Supplies,2026-10,603.96,Seasonal naive
+Category,Educational Supplies,2026-11,646.22,Seasonal naive
+Category,Educational Supplies,2026-12,403.11,Seasonal naive
+Category,Educational Supplies,2027-01,542.84,Seasonal naive
+Category,Educational Toys,2026-10,1123.55,Seasonal naive
+Category,Educational Toys,2026-11,1169.02,Seasonal naive
+Category,Educational Toys,2026-12,1646.58,Seasonal naive
+Category,Educational Toys,2027-01,1065.96,Seasonal naive
+Category,Electronic Toys,2026-10,1952.17,Seasonal naive
+Category,Electronic Toys,2026-11,2214.06,Seasonal naive
+Category,Electronic Toys,2026-12,2688.19,Seasonal naive
+Category,Electronic Toys,2027-01,1647.96,Seasonal naive
+Category,Erasers,2026-10,277.32,Seasonal naive
+Category,Erasers,2026-11,465.34,Seasonal naive
+Category,Erasers,2026-12,262.7,Seasonal naive
+Category,Erasers,2027-01,423.34,Seasonal naive
+Category,Files and Folders,2026-10,1303.83,Seasonal naive
+Category,Files and Folders,2026-11,1896.31,Seasonal naive
+Category,Files and Folders,2026-12,1447.57,Seasonal naive
+Category,Files and Folders,2027-01,1300.77,Seasonal naive
+Category,Geometry Sets,2026-10,617.67,Seasonal naive
+Category,Geometry Sets,2026-11,305.35,Seasonal naive
+Category,Geometry Sets,2026-12,254.81,Seasonal naive
+Category,Geometry Sets,2027-01,425.96,Seasonal naive
+Category,Glue and Adhesives,2026-10,1013.42,Seasonal naive
+Category,Glue and Adhesives,2026-11,2246.15,Seasonal naive
+Category,Glue and Adhesives,2026-12,990.29,Seasonal naive
+Category,Glue and Adhesives,2027-01,1086.96,Seasonal naive
+Category,Highlighters,2026-10,718.16,Seasonal naive
+Category,Highlighters,2026-11,1012.07,Seasonal naive
+Category,Highlighters,2026-12,899.79,Seasonal naive
+Category,Highlighters,2027-01,1053.94,Seasonal naive
+Category,Markers,2026-10,1264.92,Seasonal naive
+Category,Markers,2026-11,2568.64,Seasonal naive
+Category,Markers,2026-12,2836.15,Seasonal naive
+Category,Markers,2027-01,2299.75,Seasonal naive
+Category,Musical Toys,2026-10,643.1,Seasonal naive
+Category,Musical Toys,2026-11,913.3,Seasonal naive
+Category,Musical Toys,2026-12,761.39,Seasonal naive
+Category,Musical Toys,2027-01,778.21,Seasonal naive
+Category,Notebooks,2026-10,971.53,Seasonal naive
+Category,Notebooks,2026-11,3097.25,Seasonal naive
+Category,Notebooks,2026-12,1688.99,Seasonal naive
+Category,Notebooks,2027-01,1340.59,Seasonal naive
+Category,Office Supplies,2026-10,2564.56,Seasonal naive
+Category,Office Supplies,2026-11,3062.19,Seasonal naive
+Category,Office Supplies,2026-12,2864.42,Seasonal naive
+Category,Office Supplies,2027-01,975.66,Seasonal naive
+Category,Outdoor Toys,2026-10,1323.44,Seasonal naive
+Category,Outdoor Toys,2026-11,1938.98,Seasonal naive
+Category,Outdoor Toys,2026-12,785.11,Seasonal naive
+Category,Outdoor Toys,2027-01,515.88,Seasonal naive
+Category,Paper Products,2026-10,1942.27,Seasonal naive
+Category,Paper Products,2026-11,2543.64,Seasonal naive
+Category,Paper Products,2026-12,1734.04,Seasonal naive
+Category,Paper Products,2027-01,1730.03,Seasonal naive
+Category,Pencils,2026-10,1807.96,Seasonal naive
+Category,Pencils,2026-11,1634.04,Seasonal naive
+Category,Pencils,2026-12,1118.69,Seasonal naive
+Category,Pencils,2027-01,2452.82,Seasonal naive
+Category,Pens,2026-10,3451.87,Seasonal naive
+Category,Pens,2026-11,4036.78,Seasonal naive
+Category,Pens,2026-12,2497.98,Seasonal naive
+Category,Pens,2027-01,3191.52,Seasonal naive
+Category,Puzzles,2026-10,500.13,Seasonal naive
+Category,Puzzles,2026-11,881.59,Seasonal naive
+Category,Puzzles,2026-12,1116.47,Seasonal naive
+Category,Puzzles,2027-01,741.32,Seasonal naive
+Category,Remote Control Toys,2026-10,1929.63,Seasonal naive
+Category,Remote Control Toys,2026-11,3002.38,Seasonal naive
+Category,Remote Control Toys,2026-12,2599.61,Seasonal naive
+Category,Remote Control Toys,2027-01,1641.1,Seasonal naive
+Category,STEM Toys,2026-10,1879.36,Seasonal naive
+Category,STEM Toys,2026-11,1826.56,Seasonal naive
+Category,STEM Toys,2026-12,2814.04,Seasonal naive
+Category,STEM Toys,2027-01,2279.54,Seasonal naive
+Category,School Bags,2026-10,1198.64,Seasonal naive
+Category,School Bags,2026-11,2204.93,Seasonal naive
+Category,School Bags,2026-12,1467.27,Seasonal naive
+Category,School Bags,2027-01,2268.15,Seasonal naive
+Category,Science Kits,2026-10,481.41,Seasonal naive
+Category,Science Kits,2026-11,1299.69,Seasonal naive
+Category,Science Kits,2026-12,807.52,Seasonal naive
+Category,Science Kits,2027-01,719.41,Seasonal naive
+Category,Scissors,2026-10,584.37,Seasonal naive
+Category,Scissors,2026-11,504.68,Seasonal naive
+Category,Scissors,2026-12,400.44,Seasonal naive
+Category,Scissors,2027-01,632.09,Seasonal naive
+Category,Sharpeners,2026-10,379.4,Seasonal naive
+Category,Sharpeners,2026-11,689.57,Seasonal naive
+Category,Sharpeners,2026-12,824.21,Seasonal naive
+Category,Sharpeners,2027-01,1017.28,Seasonal naive
+Category,Sticky Notes,2026-10,1007.29,Seasonal naive
+Category,Sticky Notes,2026-11,1414.14,Seasonal naive
+Category,Sticky Notes,2026-12,959.9,Seasonal naive
+Category,Sticky Notes,2027-01,1066.99,Seasonal naive
+Category,Toy Cars,2026-10,819.3,Seasonal naive
+Category,Toy Cars,2026-11,1252.76,Seasonal naive
+Category,Toy Cars,2026-12,921.23,Seasonal naive
+Category,Toy Cars,2027-01,936.58,Seasonal naive
+Category,Whiteboards,2026-10,4372.77,Seasonal naive
+Category,Whiteboards,2026-11,2316.77,Seasonal naive
+Category,Whiteboards,2026-12,2191.32,Seasonal naive
+Category,Whiteboards,2027-01,2809.19,Seasonal naive
+Group,Stationery,2026-10,28288.62,XGBoost
+Group,Stationery,2026-11,38582.88,XGBoost
+Group,Stationery,2026-12,29703.88,XGBoost
+Group,Stationery,2027-01,35339.29,XGBoost
+Group,Toys,2026-10,18294.88,XGBoost
+Group,Toys,2026-11,26017.87,XGBoost
+Group,Toys,2026-12,28080.56,XGBoost
+Group,Toys,2027-01,19801.38,XGBoost
+Total,Total,2026-10,51375.19,Holt-Winters
+Total,Total,2026-11,64573.05,Holt-Winters
+Total,Total,2026-12,61887.92,Holt-Winters
+Total,Total,2027-01,64464.27,Holt-Winters

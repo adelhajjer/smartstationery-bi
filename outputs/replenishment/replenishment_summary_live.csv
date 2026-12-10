@@ -1,0 +1,6 @@
+Status,Products,Forecast_Units,Value_at_Risk_JOD,Order_Cost_JOD
+Stock-out,118,584,7439,5225
+Reorder now,30,1523,11561,6057
+Adequate,272,5572,62478,0
+Excess,3303,12325,151207,0
+No demand,1176,0,0,0

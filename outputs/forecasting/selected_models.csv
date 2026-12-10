@@ -1,0 +1,4 @@
+level,model,WAPE_pct
+Category,Seasonal naive,25.90689238563367
+Group,XGBoost,9.021574867335993
+Total,Holt-Winters,6.233123219789604

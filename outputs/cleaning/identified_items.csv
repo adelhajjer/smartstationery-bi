@@ -1,0 +1,7 @@
+item,count,handling
+Products with no recorded sales,323,keep; report as slow movers
+Products with Stock_Quantity = 0,147,keep; compare with recent sales velocity
+Lines with Quantity >= 20 (bulk),687,flag Is_Bulk = 1
+Lines with net sales below catalogue cost,488,flag Below_Cost = 1; report in profitability
+Supplier category labels (10) vs product categories (35),10,route supplier analysis through Supplier_ID
+Lines dated 24–27 Oct 2026 (compressed final days),745,exclude last partial week from model training

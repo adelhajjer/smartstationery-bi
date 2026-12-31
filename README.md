@@ -73,6 +73,14 @@ All `Orders.Product_ID` values exist in `Products`; all `Products.Supplier_ID` v
 | `03_forecasting_models.ipynb` | Seasonal naive, Holt-Winters, SARIMA(X), XGBoost — rolling-origin backtest and final forecasts | https://colab.research.google.com/github/adelhajjer/smartstationery-bi/blob/main/03_forecasting_models.ipynb |
 | `04_replenishment_scenario.ipynb` | Replenishment decision support: forecast × stock × lead time → Stock-out / Reorder / Adequate / Excess, purchase list, back-to-school backtest | https://colab.research.google.com/github/adelhajjer/smartstationery-bi/blob/main/04_replenishment_scenario.ipynb |
 
+
+## Report and presentation
+
+| File | Content |
+|---|---|
+| `report/SmartStationery_Report.docx` | Full project report (data, cleaning, EDA, dashboard, forecasting, replenishment, results, references) |
+| `presentation/SmartStationery_Defense.pptx` | Defense presentation |
+
 ## Outputs
 
 - `outputs/cleaning/` — star schema (`fact_sales`, `dim_product`, `dim_supplier`, `dim_date`) and aggregates (daily, weekly, monthly, category-month, category-week, product-month), plus the quality-check log. Load these into Power BI.

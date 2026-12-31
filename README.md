@@ -78,7 +78,7 @@ All `Orders.Product_ID` values exist in `Products`; all `Products.Supplier_ID` v
 
 | File | Content |
 |---|---|
-| `report/SmartStationery_Report.docx` | Full project report (data, cleaning, EDA, dashboard, forecasting, replenishment, results, references) |
+| `SmartStationery Report.docx` | Full project report (data, cleaning, EDA, dashboard, forecasting, replenishment, results, references) |
 | `presentation/SmartStationery_Defense.pptx` | Defense presentation |
 
 ## Outputs
